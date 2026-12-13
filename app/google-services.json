@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "286299432732",
+    "project_id": "baz-turnament",
+    "storage_bucket": "baz-turnament.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:286299432732:android:3014d18d9b94e59b2a3cd9",
+        "android_client_info": {
+          "package_name": "com.baz.tounament"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0Nr4UhoFl0CwXI8jp_YX-0szKQAZhJPQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
